@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-ddd">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # js-ddd
+
+[![CI](https://github.com/hexlet-components/js-ddd/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/js-ddd/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/js-ddd/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/js-ddd/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-ddd), образовательного проекта.
 
 Пример предметной модели в духе Domain Driven Design: кинотеатр с залами, сеансами, билетами и деньгами.
 
@@ -21,9 +37,3 @@ make test
 ```
 
 Начинать чтение стоит с `src/services`: там видно, из чего собирается сценарий.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-ddd)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-ddd).
