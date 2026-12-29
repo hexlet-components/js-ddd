@@ -29,6 +29,12 @@
 
 Ценность примера в границах между слоями: сущность не знает, где её хранят, а сценарий не лезет внутрь сущности.
 
+## Запуск в браузере
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hexlet-components/js-ddd?quickstart=1)
+
+Кнопка открывает проект в редакторе GitHub Codespaces. Node.js, pnpm и зависимости ставятся сами при создании, это занимает несколько минут. Когда установка закончится, выполните в терминале `make test`.
+
 ## Запуск
 
 ```bash
