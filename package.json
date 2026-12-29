@@ -37,5 +37,5 @@
     "oxlint": "^1.91.0",
     "vitest": "^4.1.12"
   },
-  "packageManager": "pnpm@12.6.0"
+  "packageManager": "pnpm@12.31.0"
 }
